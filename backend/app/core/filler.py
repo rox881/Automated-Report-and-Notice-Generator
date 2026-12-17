@@ -1,5 +1,5 @@
 from pathlib import Path
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from app.config import settings
 from app.utils.errors import FillerError

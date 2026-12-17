@@ -1,6 +1,6 @@
 import re
 from datetime import datetime
-from docxtpl import RichText
+from docform import RichText
 
 from app.schemas.fields import FieldSpec
 

@@ -1,5 +1,5 @@
 import docx
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 src_path = r"C:\Users\Gaurav\.gemini\antigravity\brain\49dcb98d-aa68-418e-81ec-39b8a774f8cc\.user_uploaded\media_1790774183369.docx"
 template_path = r"templates\notice\template.docx"
@@ -44,7 +44,7 @@ print(f"Template saved to {template_path}")
 
 tpl = DocxTemplate(template_path)
 # Let's test with simple render
-from docxtpl import RichText
+from docform import RichText
 
 context = {
     "academic_year": "2026-27",
